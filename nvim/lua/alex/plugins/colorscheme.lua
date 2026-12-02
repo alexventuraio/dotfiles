@@ -75,9 +75,14 @@ return {
     'navarasu/onedark.nvim',
     priority = 1000, -- make sure to load this before all the other start plugins
     config = function()
-      require('onedark').setup {
-        style = 'darker'
-      }
+      require('onedark').setup({
+        style = 'darker',
+        -- Change code style ---
+        -- Options are italic, bold, underline, none
+        code_style = {
+          comments = 'none',  -- Disable italic for comments
+        },
+      })
 
       require('onedark').load()
     end
